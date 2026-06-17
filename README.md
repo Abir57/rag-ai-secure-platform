@@ -81,3 +81,9 @@ Créer une plateforme IA sécurisée de niveau entreprise avec :
 
 ## Structure du projet
 
+frontend/   → Interface utilisateur (Next.js)  
+backend/    → API FastAPI  
+rag/        → Moteur RAG (ingestion + retrieval)  
+infra/      → Docker, CI/CD, configuration DevOps  
+docs/       → Documentation technique  
+
